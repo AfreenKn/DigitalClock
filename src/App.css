@@ -9,11 +9,7 @@ body, html {
   align-items: center;
 }
 
-.clock-container {
-  /* height: 100vh;
-  width: 100%;
-   */
-}
+
 
 .clock {
    background-color: rgba(0, 0, 0, 0.5); /*translucent dark background */
